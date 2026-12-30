@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=soft&height=220&color=gradient&text=Awais%20Ahmad&reversal=false&fontAlignY=45&animation=fadeIn&desc=Senior%20Backend%20and%20AI%20Engineer%20%C2%B7%207%2B%20Years&descAlignY=70&descSize=26" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=fd1d1d&center=true&vCenter=true&width=680&lines=Scaled+to+1M+%2B+Monthly+Transactions;Distributed+Systems+%7C+AWS+Cloud+Architect;Event-Driven+Microservices+at+Scale;RAG+Pipelines+%7C+LLM+Workflow+Automation;Founding+Engineer+%7C+0+to+1+and+Beyond)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=fd1d1d&center=true&vCenter=true&width=680&lines=Scaled+to+1.5M+%2B+Monthly+Transactions;Distributed+Systems+%7C+AWS+Cloud+Architect;Event-Driven+Microservices+at+Scale;RAG+Pipelines+%7C+LLM+Workflow+Automation;Founding+Engineer+%7C+0+to+1+and+Beyond)](https://git.io/typing-svg)
 
 [![Open to Senior & Lead roles](https://img.shields.io/badge/Open_to-Senior_%26_Lead_Roles-2ea44f?style=for-the-badge)](https://www.linkedin.com/in/itsahmadawais/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itsahmadawais/)
@@ -21,7 +21,7 @@ I design, build and scale **backend systems and AI platforms** that hold up in p
 
 <div align="center">
 
-| 📈 **1M+** | 🧠 **AI Platform Lead** | 🚀 **0 → 1** |
+| 📈 **1.5M+** | 🧠 **AI Platform Lead** | 🚀 **0 → 1** |
 | :---: | :---: | :---: |
 | monthly transactions on distributed AWS microservices | led backend & AI platform engineering | products shipped as founding engineer & solo architect |
 
